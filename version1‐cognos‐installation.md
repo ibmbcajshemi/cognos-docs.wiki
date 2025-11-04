@@ -6,7 +6,6 @@ sudo dnf groupinstall -y "Server with GUI"
 sudo dnf install -y tigervnc-server perl xorg-x11-xauth xorg-x11-fonts-Type1 xorg-x11-fonts-misc firewalld
 sudo systemctl enable --now firewalld
 sudo firewall-cmd --permanent --add-port=5901/tcp
-sudo firewall-cmd --permanent --add-port=9300/tcp
 sudo firewall-cmd --reload
 ```
 
